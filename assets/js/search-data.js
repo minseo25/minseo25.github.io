@@ -54,7 +54,7 @@ ninja.data = [{
           section: "News",},{id: "news-three-papers-efficientrollout-asyncopd-mage-accepted-to-neurips-2026-thanks-to-my-collaborators-at-furiosaai-berkeley-and-snu",
           title: 'Three papers (EfficientRollout, AsyncOPD, MAGE) accepted to NeurIPS 2026. Thanks to my collaborators...',
           description: "",
-          section: "News",},{id: "news-we-released-2dsd-our-work-on-two-dimensional-sd-for-looped-language-models-lms-it-works-with-any-block-drafter-and-supports-both-model-wise-and-block-wise-looped-lms",
+          section: "News",},{id: "news-we-released-2dsd-our-work-on-two-dimensional-sd-for-looped-language-models-lms-it-works-with-any-block-drafter-and-supports-the-latest-looped-lms-inkling-2-mini-dory",
           title: 'We released 2DSD, our work on two-dimensional SD for looped language models (LMs)....',
           description: "",
           section: "News",},{id: "projects-arc-agi-solver",
